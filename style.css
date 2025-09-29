@@ -1,0 +1,230 @@
+@keyframes float {
+  0%   { transform: translate(-50%, -50%) translateY(0); }
+  50%  { transform: translate(-50%, -50%) translateY(-20px); }
+  100% { transform: translate(-50%, -50%) translateY(0); }
+}
+
+@keyframes fadeInText {
+  from { opacity: 0; transform: translateY(20px);}
+  to   { opacity: 1; transform: translateY(0);}
+}
+
+body, html {
+    height: 100%;
+    margin: 0;
+}
+
+.onboard-bg {
+    font-family: "Mansalva";
+    position: relative;
+    width: 100vw;
+    height: 100vh; 
+    max-height: 100vh; /* prevent overflow */
+    background: url("assets/pixelated_bg.png") no-repeat center center;
+    background-size: cover; /* keep aspect ratio, no cropping */
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.welcome-title {
+    font-family: "Fascinate";
+    font-size: 68px;
+    font-style: normal;
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+    color: #ecaa98;
+    text-shadow: 4px 5px 0px #08201a;
+    animation: float 2.5s ease-in-out infinite;
+}
+
+.button-group {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.button {
+    font-family: "Barrio";
+    display: inline-block;
+    margin: 20px;
+    padding: 15px 30px;
+    font-size: 24px;
+    color: #08201a;
+    background-color: #ecaa98;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: 4px 5px 0px #08201a;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.about-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 600px;
+    margin: 0;
+    padding: 20px;
+    font-size: 18px;
+    line-height: 1.4;
+    color: #333;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.back-button {
+    display: block;
+    margin: 20px auto 0 auto;
+    padding: 10px 20px;
+    font-size: 18px;
+    color: #08201a;
+    background-color: #ecaa98;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: 4px 5px 0px #08201a;
+    text-align: center;
+    width: 120px;
+}
+
+.desk-scene {
+    position: relative;
+    width: 100vw;
+    height: 100vh; 
+    max-height: 100vh; /* prevent overflow */
+    background: url("assets/desk_background.png") no-repeat center center;
+    background-size: cover; /* keep aspect ratio, no cropping */
+    margin: 0 auto;
+    /* overflow: hidden; */
+}
+
+.item {
+    position: absolute;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+/* Example positions */
+.headphones {
+    top: 75%;
+    left: 5%;
+    width: 15%;
+}
+
+.journal {
+    top: 42%;
+    left: 9%;
+    width: 4.1%;
+}
+
+.letter{
+    top: 21%;
+    left: 81%;
+    width: 7%;
+}
+
+.mouse{
+    top: 80%;
+    left: 68%;
+    width: 9%;
+}
+
+.mug {
+    top: 65%;
+    left: 80%;
+    width: 13%;
+}
+
+.note {
+    top: 52.5%;
+    left: 71.5%;
+    width: 5%;
+}
+
+.polaroid {
+    top: 22%;
+    left: 66%;
+    width: 9%;
+}
+
+.poster {
+    top: 6%;
+    left: 15%;
+    width: 25%;
+    height: auto;
+}
+
+.smiski {
+    top: 31%;
+    left: 50%;
+    width: 4%;
+}
+
+.totoro {
+    top: 54%;
+    left: 20%;
+    width: 14%;
+}
+
+/* Hover effect */
+.item:hover {
+    transform: scale(1.1);
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(187, 187, 187, 0.7);
+    color: white;
+    padding: 50px;
+}
+
+:target.overlay {
+    display: block;
+}
+
+.overlay > div {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    color: #222;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    padding: 32px 24px;
+    max-width: 500px;
+    width: 90vw;
+    text-align: left;
+    position: relative;
+}
+
+.overlay a {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    font-size: 24px;
+    color: #ecaa98;
+    text-decoration: none;
+    font-weight: bold;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.overlay p {
+    font-family: "Mansalva";
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.6;
+    color: #222;
+    animation: fadeInText 0.8s ease;
+}

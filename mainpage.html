@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Daphne's Desk</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="assets/smiski.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barrio&family=Fascinate&family=Mansalva&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="desk-scene">
+        <!-- <img src="assets/desk_background.png" alt="Desk background" class="desk-bg"> -->
+        <div style="position: absolute; top: 16px; left: 16px; display: flex; gap: 15px; z-index: 10;">
+          <a href="index.html">
+            <img src="assets/home-icon.png" alt="Home" class="home-ico" style="width: 32px; height: 32px;">
+          </a>
+          <a href="about.html">
+            <img src="assets/about-icon.png" alt="About" class="about-ico" style="width: 32px; height: 32px;">
+          </a>
+        </div>
+        
+        <!-- Clickable items -->
+        <a href="#headphones-info">
+          <img src="assets/headphones.png" alt="Headphones" class="item headphones">
+        </a>
+        <a href="#journal-info">
+          <img src="assets/journal.png" alt="Journal" class="item journal">
+        </a>
+        <a href="#letters-info">
+          <img src="assets/letter.png" alt="Letter" class="item letter">
+        </a>
+        <a href="#mouse-info">
+          <img src="assets/mouse.png" alt="Computer Mouse" class="item mouse">
+        </a>
+        <a href="#mug-info">
+          <img src="assets/mug.png" alt="Mug" class="item mug">
+        </a>
+        <a href="#note-info">
+          <img src="assets/note.png" alt="Note" class="item note">
+        </a>
+        <a href="#polaroid-info">
+          <img src="assets/polaroid.png" alt="Dog Polaroid" class="item polaroid">
+        </a>
+        <a href="#poster-info">
+          <img src="assets/poster.png" alt="Poster" class="item poster">
+        </a>
+        <a href="#smiski-info">
+          <img src="assets/smiski.png" alt="Smiski" class="item smiski">
+        </a>
+        <a href="#totoro-info">
+          <img src="assets/totoro.png" alt="Totoro" class="item totoro">
+        </a>
+        <img id="computer-screen" src="assets/computerscreen.png" alt="Computer Screen" style="display:none; position:absolute; top:40%; left:37%; width:25%;">
+
+
+        <div id="headphones-info" class="overlay">
+          <div>
+            <a href="#">✖</a>
+            <p>Hum hum hum... Listening to music while doing any task is a must. And putting on headphones tricks my brain into focusing on studying. Until I start singing along...</p>
+          </div>
+        </div>
+
+        <div id="journal-info" class="overlay">
+          <div>
+            <a href="#">✖</a>
+            <p>Hey! What do you think you're doing! That's private hmph I write all my thoughts there as well as my goals and other memories. You don't need to read it. </p>
+          </div>
+        </div>
+
+        <div id="letters-info" class="overlay">
+          <div>
+            <a href="#">✖</a>
+            <p>I once got a letter from a friend in Ecuador when I volunteered for 3 weeks. Although there was a language barrier, we became good friends, and the letter she wrote me as before I flew back to New York remains precious to me.</p>
+          </div>
+        </div>
+
+        <div id="mouse-info" class="overlay">
+          <div>
+            <a href="#">✖</a>
+            <p>I recently upgraded my computer after 6 years. My old computer had been working extra hard in handling iOS dev, 3D animation, and Adobe tools. I experienced many crashes (though it never fully gave up on me). Nonetheless, it was time to get a stronger computer.</p>
+          </div>
+        </div>
+
+        <div id="mug-info" class="overlay">
+          <div>
+            <a href="#">✖</a>
+            <p>Coffee or tea is a must. The more caffeine the better... Need the energy for late night studying (and finishing projects last minute....)</p>
+          </div>
+        </div>
+
+        <div id="note-info" class="overlay">
+          <div>
+            <a href="#">✖</a>
+            <p>Notes are sprawled across my desk both physical and digital. I need many reminders and to-do lists to keep me organized and stay on top of everything. I also jot down random notes to not forget anything.</p>
+          </div>
+        </div>
+
+        <div id="polaroid-info" class="overlay">
+          <div>
+            <a href="#">✖</a>
+            <p>A polaroid of my dog Daisy. I've had her for almost 2 years (her gotcha day is coming up October 14th!). She is almost 5 years old and is my light and joy. She is a norfolk terrier mix and is the most diva dog you'll ever meet.</p>
+          </div>
+        </div>
+
+        <div id="poster-info" class="overlay">
+          <div>
+            <a href="#">✖</a>
+            <p>Posters and prints on the wall reflect my interests, I have many posters from k-pop groups such as ATEEZ, concert banners, and anime prints.</p>
+          </div>
+        </div>
+
+        <div id="smiski-info" class="overlay">
+          <div>
+            <a href="#">✖</a>
+            <p>Smiski glows softly in the dark, a little figure that sleeps on the top of my computer. There may just be one on my desk, but many around my room.</p>
+          </div>
+        </div>
+
+        <div id="totoro-info" class="overlay">
+          <div>
+            <a href="#">✖</a>
+            <p>Totoro reminds me of my love for Studio Ghibli. This crochet toy in particular was a gift from a dear friend of mine.</p>
+          </div>
+        </div>
+    </div>
+
+    <script>
+      let mouseClicked = false;
+        document.querySelector('.mouse').addEventListener('click', function(e) {
+          if (!mouseClicked) {
+            document.getElementById('computer-screen').style.display = 'block';
+            mouseClicked = true;
+          }
+        });
+    </script>
+  </body>
+</html>
